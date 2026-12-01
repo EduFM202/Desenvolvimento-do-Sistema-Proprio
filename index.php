@@ -76,7 +76,7 @@ $animes_destaque = $conn->query("SELECT id, titulo, imagem_capa FROM animes ORDE
     <hr class="section-divider" />
 
     <section class="most-searched">
-      <h2>Animes mais procurados</h2>
+      <h2>Animes Cadastrados:</h2>
 
       <div class="anime-grid">
         <?php if ($animes_destaque->num_rows > 0): ?>
