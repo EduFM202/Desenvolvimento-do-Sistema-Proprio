@@ -1,0 +1,139 @@
+/* base e fundo */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--preto);
+  color: var(--branco);
+  line-height: 1.6;
+  min-height: 100vh;
+  font-family: var(--font);
+}
+
+span {
+  color: var(--roxo-neon);
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background-color: var(--preto);
+  background-image: url("../../assets/totoro-wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* card de login */
+.login-card {
+  background: rgba(23, 21, 46, 0.55);
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.login-header h1 {
+  font-size: 3.2rem;
+  color: var(--branco);
+  margin-bottom: 0.25rem;
+}
+
+.login-header p {
+  color: var(--rosa-neon);
+  font-size: 0.9rem;
+}
+
+/* formulario */
+.login-card form {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--branco);
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid rgba(0, 217, 255, 0.5);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: var(--font);
+  color: var(--azul-eletrico);
+  background: var(--roxo-escuro);
+  transition: 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--rosa-neon);
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.2);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 30px;
+  font-family: var(--font);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+  background: rgba(0, 217, 255, 0.8);
+  color: var(--roxo-escuro);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: var(--rosa-neon);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* dica de acesso */
+.login-hint {
+  margin-top: 1.25rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--rosa-escuro);
+  border: 1px solid rgba(236, 72, 153, 0.45);
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--branco);
+}
+
+.login-hint code {
+  background: var(--rosa-neon);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
